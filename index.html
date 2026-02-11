@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ランダムカラーパレット生成機</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Color Palette Generator</h1>
+            <p>スペースキー または ボタンを押して新しい色を探そう！</p>
+        </header>
+
+        <div class="palette">
+            <div class="color-box"><span class="hex-code">#FFFFFF</span></div>
+            <div class="color-box"><span class="hex-code">#FFFFFF</span></div>
+            <div class="color-box"><span class="hex-code">#FFFFFF</span></div>
+            <div class="color-box"><span class="hex-code">#FFFFFF</span></div>
+            <div class="color-box"><span class="hex-code">#FFFFFF</span></div>
+        </div>
+
+        <button id="generate-btn" class="btn">新しいパレットを生成</button>
+    </div>
+
+    <div id="toast" class="toast">コピーしました！</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
